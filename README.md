@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 2048 Game Deployment on Amazon EKS
+# 2048 Game Deployment on Amazon EKS
 
 ### Kubernetes End-to-End Project with Monitoring Stack
 
@@ -16,7 +16,7 @@
 
 ---
 
-# 📌 Project Overview
+#  Project Overview
 
 This project demonstrates deploying a containerized **2048 Game Application** on **Amazon EKS** using Kubernetes.
 
@@ -24,7 +24,7 @@ The project also integrates **Prometheus** and **Grafana** for Kubernetes monito
 
 ---
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 - Amazon EKS
 - Kubernetes
@@ -38,7 +38,7 @@ The project also integrates **Prometheus** and **Grafana** for Kubernetes monito
 
 ---
 
-# 🏗️ Project Architecture
+#  Project Architecture
 
 ```text
 Users
@@ -61,7 +61,7 @@ Prometheus + Grafana Monitoring
 
 ---
 
-# ☁️ EKS Cluster
+#  EKS Cluster
 
 The EKS cluster was created using `eksctl`.
 
@@ -78,7 +78,7 @@ eksctl create cluster \
 
 ---
 
-## 📸 EKS Cluster Overview
+##  EKS Cluster Overview
 
 <p align="center">
   <img width="100%" alt="EKS Cluster" src="https://github.com/user-attachments/assets/c6674ae7-961b-40e7-87f0-ccd61c97f261"/>
@@ -86,7 +86,7 @@ eksctl create cluster \
 
 ---
 
-# 🚀 Kubernetes Deployment
+#  Kubernetes Deployment
 
 ## deployment.yaml
 
@@ -120,7 +120,7 @@ spec:
 
 ---
 
-# 📦 Running Pods
+#  Running Pods
 
 ## Verify Pods
 
@@ -134,7 +134,7 @@ kubectl get pods
 
 ---
 
-# 🌐 Kubernetes Service
+#  Kubernetes Service
 
 ## service.yaml
 
@@ -159,7 +159,7 @@ spec:
 
 ---
 
-# 🔗 Exposed Services
+#  Exposed Services
 
 ## Verify Services
 
@@ -173,7 +173,7 @@ kubectl get svc
 
 ---
 
-# 🎮 Running Application
+#  Running Application
 
 The application was exposed publicly using an AWS LoadBalancer service.
 
@@ -183,7 +183,7 @@ The application was exposed publicly using an AWS LoadBalancer service.
 
 ---
 
-# 📊 Monitoring Stack
+#  Monitoring Stack
 
 The monitoring stack was installed using Helm.
 
@@ -199,7 +199,7 @@ helm install monitoring prometheus-community/kube-prometheus-stack
 
 ---
 
-# 📈 Grafana Dashboard
+#  Grafana Dashboard
 
 Grafana was used to visualize:
 - Kubernetes Cluster Metrics
@@ -214,7 +214,7 @@ Grafana was used to visualize:
 
 ---
 
-# 🔍 Monitoring Verification Commands
+#  Monitoring Verification Commands
 
 ## Check Monitoring Pods
 
@@ -249,7 +249,7 @@ kubectl get secret monitoring-grafana \
 
 ---
 
-# 🔎 Kubernetes Verification Commands
+#  Kubernetes Verification Commands
 
 ```bash
 kubectl get nodes
@@ -263,7 +263,7 @@ kubectl get svc
 
 ---
 
-# 📚 Key Learnings
+#  Key Learnings
 
 - Kubernetes Deployments & Services
 - Amazon EKS Cluster Management
@@ -275,7 +275,7 @@ kubectl get svc
 
 ---
 
-# ✅ Project Outcomes
+#  Project Outcomes
 
 - Successfully deployed a containerized application on Amazon EKS
 - Configured Kubernetes Deployments and Services
